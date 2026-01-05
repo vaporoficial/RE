@@ -1,0 +1,11 @@
+
+{
+  "name": "Temporizador Mestre IA",
+  "description": "Um aplicativo de timer e alarmes com tecnologia de voz por IA (Gemini TTS), presets rápidos e uma interface flutuante estilo Messenger.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "permissions": [
+    "notifications"
+  ]
+}
